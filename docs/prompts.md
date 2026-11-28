@@ -2,7 +2,7 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-47 GPT-6.2 Astra videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with GPT-6.2 Astra on SandBase Lab. New to prompting GPT-6.2 Astra? Start with the [prompt guide](prompt-guide.md).
+48 GPT-6.2 Astra videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with GPT-6.2 Astra on SandBase Lab. New to prompting GPT-6.2 Astra? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, so open the post on X to read the full thread. Posts keep the creator's language.
 
@@ -10,7 +10,7 @@ Each entry quotes the creator's post as published on X, where the prompt is shar
 - [Motion graphics](#motion-graphics) (2)
 - [Games](#game) (4)
 - [Explainers](#explainer) (3)
-- [Tests & comparisons](#comparison) (31)
+- [Tests & comparisons](#comparison) (32)
 
 <a id="3d-scene"></a>
 
@@ -624,31 +624,6 @@ This is my first test on neon and contrary to what's out there, sure enough neon
 Nevertheless, this is a very excellent upgrade from Google.
 ```
 
-### Comparison of animated rocket launch generations
-
-[@HavisT83099](https://x.com/HavisT83099/status/2125220812554723580) · [Watch](https://www.sandbase.ai/lab/media/x/kimi-k3-1/2125220812554723580/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2125220812554723580?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
-
-```text
-Gemini 4 Neon parked two giant boulders in front of the camera 💀
-
-Same photo, same prompt: make this rocket launch move.
-
-🥇 Claude Opus 5.5: $4.11 · 20 min
-🥈 GPT-6.2 Astra: $0.51 · 4 min
-🥉 Kimi K3.1 Pro: $0.34 · 9 min
-💀 Gemini 4 Neon: $0.63 · 6 min
-
-Opus got the whole launch. Flame, smoke rolling over the pad, and the camera tilts up and follows it into the sky.
-
-Astra cut the sky and the shoreline out of the reference photo again and built the launch on top of them. Looks great, but the rocket only gets a bit above the tower before the loop fades back.
-
-Kimi launched a toy rocket 😭
-
-Neon's rocket flies fine. You just see most of it over a rock.
-
-Which one would you watch?
-```
-
 ### Comparison of bench press body anatomy animation
 
 [@LordMarket22](https://x.com/LordMarket22/status/2125295428237398395) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2125295428237398395/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2125295428237398395?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
@@ -862,4 +837,47 @@ someone just ran the same three.js prompt through gpt-6.2 astra and gemini 4 neo
 test by @teddyaisi
 
 astra came in better, cheaper and faster on this one
+```
+
+### Two models building a DeLorean in Blender
+
+[@noclipepe](https://x.com/noclipepe/status/2126381294569292123) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126381294569292123/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2126381294569292123?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+Opus 5.6 vs GPT-6.2 Astra built a DeLorean in Blender
+
+No 3D assets. Nobody touched Blender. Just Python
+
+Opus 5.6: 21 min, routing
+GPT-6.2 Astra: 11 min, $1.08
+
+How it works:
+· the model writes a Python script, Blender runs it in the background
+· after every stage it renders a snapshot, checks it and fixes what's off
+· the right side of the video is exactly those snapshots
+
+Free template + prompt in the reply
+```
+
+### Comparison of models visualizing how a turbocharger works
+
+[@HavisT83099](https://x.com/HavisT83099/status/2126657735810838549) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126657735810838549/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2126657735810838549?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+GPT-6 Astra built a turbo that looks like it already blew up 💀
+
+One prompt: show how a turbocharger actually works.
+
+🥇 Claude Fable 5.2: $10.09 · 16 min
+🥈 Claude Opus 5.5: $7.82 · 18 min
+🥉 GPT-6.2 Astra: $2.17 · 3 min
+💀 GPT-6 Astra: $4.77 · 11 min
+
+Fable sliced it clean down the middle. Red-hot turbine on one side, blue air getting packed into the compressor on the other, and the boost needle climbs as it spins up.
+
+Opus went realistic, with glowing iron and sparks spitting out of the turbine.
+
+GPT-6.2 Astra finished in under 3 minutes and made it look like a textbook page.
+
+GPT-6 Astra left every part floating a few inches from the next one 😭
 ```
