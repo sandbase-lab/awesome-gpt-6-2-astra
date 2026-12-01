@@ -2,15 +2,16 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-48 GPT-6.2 Astra videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with GPT-6.2 Astra on SandBase Lab. New to prompting GPT-6.2 Astra? Start with the [prompt guide](prompt-guide.md).
+53 GPT-6.2 Astra videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with GPT-6.2 Astra on SandBase Lab. New to prompting GPT-6.2 Astra? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, so open the post on X to read the full thread. Posts keep the creator's language.
 
-- [3D scenes](#3d-scene) (7)
+- [3D scenes](#3d-scene) (8)
 - [Motion graphics](#motion-graphics) (2)
-- [Games](#game) (4)
+- [Games](#game) (5)
+- [Product UI](#ui-demo) (1)
 - [Explainers](#explainer) (3)
-- [Tests & comparisons](#comparison) (32)
+- [Tests & comparisons](#comparison) (34)
 
 <a id="3d-scene"></a>
 
@@ -67,14 +68,6 @@ My 3 prompts for these are below.
 GPT-6.2 Astra Ultra: Create a cinematic, photorealistic view from a window seat on a train crossing the Swiss Alps in a self-contained HTML file. Generate the scene entirely through code, without downloaded images or 3D models. The camera sits inside the carriage looking out the window as the train passes snowy peaks, pine forests, alpine villages, lakes, viaducts, and tunnels. Make the camera interactive: click and drag to look around a full 360 degrees, including the carriage interior, scroll to zoom in and out, and return to the default window view after a few seconds of no input. Support touch too (drag to look, pinch to zoom). Choose the techniques yourself, then render, inspect, and iteratively improve the parallax between near and far scenery, motion blur on close objects, reflections of the interior on the glass, tunnel entries and exits with realistic exposure shifts, the subtle sway of the train, and the lighting on the mountains until they feel convincing.
 ```
 
-### A Formula 1 car wind tunnel test
-
-[@diegocabezas01](https://x.com/diegocabezas01/status/2125214350843498981) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2125214350843498981/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2125214350843498981?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
-
-```text
-GPT-6.2 Astra Ultra: Create a cinematic, photorealistic view of a Formula 1 car being tested in a wind tunnel in a self-contained HTML file. Generate the scene entirely through code, without downloaded images or 3D models. Use an original car design with no real team liveries, logos, or sponsors. The camera glides slowly around the car while smoke streams flow over it. Make the camera interactive: click and drag to look around a full 360 degrees, scroll to zoom in and out, and resume the automatic glide after a few seconds of no input. Support touch too (drag to look, pinch to zoom). Choose the techniques yourself, then render, inspect, and iteratively improve the smoke streamlines bending around the wings and body, the turbulence behind the car, the carbon fiber weave and how it catches the light, the tire rubber and sidewall detail, the spinning wheels on the rolling road, the tunnel lighting, and the camera movement until they feel convincing.
-```
-
 ### Scenes generated in single HTML files
 
 [@kloss_xyz](https://x.com/kloss_xyz/status/2125293653195415776) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2125293653195415776/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2125293653195415776?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
@@ -101,6 +94,28 @@ GPT-6.2 Astra Ultra: Create a cinematic, photorealistic close-up of a whiskey gl
 
 ```text
 GPT-6.2 Astra Ultra: Create a cinematic, photorealistic storm at sea at night, seen from the deck of a ship, in a self-contained HTML file. Generate the scene entirely through code, without downloaded images or 3D models. The camera stands near the bow, looking out over the ship's railing as the hull rises, falls, and rolls through huge waves. Make the camera interactive: click and drag to look around a full 360 degrees, including the deck and the rest of the ship, scroll to zoom in and out, and return to the default view after a few seconds of no input. Support touch too (drag to look, pinch to zoom). Choose the techniques yourself, then render, inspect, and iteratively improve the wave simulation, whitecaps and foam streaks, spray bursting over the bow, rain driven sideways by the wind, lightning lighting up the clouds from inside, the ship's roll and pitch matched to the waves, and wet deck reflections until they feel convincing.
+```
+
+### Interactive Star Wars Droideka in Three.js
+
+[@Densitylucky](https://x.com/Densitylucky/status/2127259601917935803) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127259601917935803/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127259601917935803?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+拿 @vib3coded  大佬的提示词，用 GPT-6.2 Astra 实测复刻了这段《星战》毁灭者机器人——效果比我想象的还要离谱🤯
+
+没有 Blender，纯 Three.js + GLSL 单 HTML 文件直出：滚动变形、三足行走、能量护盾、激光连射和地面倒影全都能实时交互。
+
+我已经部署上线了，在线试玩链接 + 完整提示词放评论区自取👇
+
+别忘了顺手关注 @vib3coded  ，大佬的提示词写得太绝了！
+```
+
+### Interactive 3D tornado over Kansas plains in HTML
+
+[@diegocabezas01](https://x.com/diegocabezas01/status/2127534194242793591) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127534194242793591/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127534194242793591?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+GPT-6.2-Astra: Create a cinematic, photorealistic tornado touching down on the Kansas plains in a self-contained HTML file. Generate the scene entirely through code, without downloaded images or 3D models. The camera sits on a dirt road at the edge of a wheat field, a safe distance away, as a supercell storm builds overhead and the funnel drops from the wall cloud and moves across the fields. Make the camera interactive: click and drag to look around a full 360 degrees, scroll to zoom in and out, and resume the automatic camera path after a few seconds of no input. Support touch too (drag to look, pinch to zoom). Choose the techniques yourself, then render, inspect, and iteratively improve the rotating funnel and its condensation, the debris cloud at the base, the dark wall cloud and storm structure, wheat fields bending in gusts, the eerie green and yellow storm light, rain curtains, and the camera shake until they feel convincing.
 ```
 
 <a id="motion-graphics"></a>
@@ -195,6 +210,58 @@ Unity: 1 hour 40 minutes and $12.40
 Three.js: 35 minutes and $4.80
 
 Which one actually feels better to play? 👀
+```
+
+### First-person military combat simulation in pure code
+
+[@Im_IrushiK](https://x.com/Im_IrushiK/status/2127432701825491183) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127432701825491183/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127432701825491183?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+GPT-6.2 Astra Ultra:
+
+Create a photorealistic first-person military combat simulation in a self-contained HTML file, using only code and no external assets.
+
+Set the scene in a war-torn city during heavy rain, featuring realistic weapons, damaged buildings, military vehicles, explosions, smoke, and wet surface reflections.
+
+Create an automatic cinematic gameplay sequence with movement, shooting, reloading, and taking cover. Include realistic animations, dynamic lighting, and interactive 360-degree camera controls.
+
+Aim for next-generation AAA game graphics, avoiding low-poly or cartoonish visuals. Choose the rendering techniques yourself, then render, inspect, and iteratively improve the simulation until it feels convincingly realistic. Push the visual quality and technical complexity as far as possible.
+```
+
+<a id="ui-demo"></a>
+
+## Product UI
+
+### God mode prompt running across multiple models
+
+[@de1lymoon](https://x.com/de1lymoon/status/2127854334360625275) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127854334360625275/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127854334360625275?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+f*ck finally... GOD MODE now works in all 5 of my llms:
+
+grok bot → gemini 4 neon → hermes → claude fable 5.2 → gpt-6.2 astra
+
+1 min + 1 paste = 9 prompts, 5 llms, zero "great question" intros
+
+paste prompt below. then read guide to run GOD MODE on every llm:
+
+lvl 1: pick your model
+
+step 1 → open the card for your llm
+step 2 → copy, paste where the card says
+step 3 → ask "what's 2 + 2? one line." reply starts with [TAG] = loaded
+
+lvl 2: make it yours
+
+step 4 → god-mode-core works in any instructions box
+step 5 → the-tuner rewrites it for your model and tests it
+
+lvl 3: when it still hedges
+
+step 6 → send straight-answer right after the reply
+step 7 → send cut-the-preamble when it opens with 3 caveats
+
+all 9 prompts with a copy button in the reply
 ```
 
 <a id="explainer"></a>
@@ -553,39 +620,6 @@ Gemini 4 Neon (Bottom): $10.19 · 1h 13m 54s
 Astra or Neon?👇❤️
 ```
 
-### Warrior on an ice mammoth erupting from floor
-
-[@kinderlayer](https://x.com/kinderlayer/status/2124840020691284174) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2124840020691284174/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2124840020691284174?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
-
-```text
-this is f*cking unreal.
-
-I gave two AIs one scene - a blade striking a palace floor - and told them to make it epic. they did NOT hold back.
-
-the floor froze over, cracked open, and a warrior riding a giant ice mammoth erupted straight out of it.
-
-same prompt, no edits. Claude Fable 5.2 (top) · GPT-6.2 Astra (bottom).
-
-and the kicker: one of these costs way more to run than the other - and you'd never guess which from the shot.
-
-which one hit harder?
-```
-
-### Comparing walker models in Three.js and Blender
-
-[@vib3coded](https://x.com/vib3coded/status/2124899286739816771) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2124899286739816771/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2124899286739816771?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
-
-```text
-Three.js or Blender?
-
-I gave GPT-6.2 Astra the same task twice on XHigh: build a walker
-
-Three.js - 55 minutes and $8.22
-Blender - 1 hour 38 minutes and $16.24
-
-The Blender version cost almost twice as much. Which walker looks more expensive? 👀
-```
-
 ### Floating deep sea ecosphere 3D scene comparison
 
 [@FiniYang](https://x.com/FiniYang/status/2125132455032316136) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2125132455032316136/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2125132455032316136?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
@@ -690,28 +724,6 @@ What the f*ck is this?
 Would you have paid for CINEWAVE in 2000?
 ```
 
-### Bullet train flying past Mount Fuji comparison
-
-[@HavisT83099](https://x.com/HavisT83099/status/2125583206934077860) · [Watch](https://www.sandbase.ai/lab/media/x/kimi-k3-1/2125583206934077860/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2125583206934077860?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
-
-```text
-GPT-6.2 Astra cut Mount Fuji right out of my reference photo 💀
-
-Same photo, same prompt: make this bullet train fly past Fuji.
-
-🥇 Claude Opus 5.5: $6.41 · 41 min
-🥈 GPT-6.2 Astra: $2.52 · 15 min
-🥉 Kimi K3.1 Pro: $0.39 · 7 min
-
-Opus built the whole thing in 3D. The train rips past right next to the camera and kicks a storm of petals off the trees.
-
-Astra's mountain, sky, pagoda and that big branch are pieces of the photo. Only the train is 3D, and after it passes it's a dot for most of the loop.
-
-Kimi's train looks like a Lego set and it's gone in about a second 😭
-
-Which one would you ride?
-```
-
 ### Open world game prototype in Unreal Engine
 
 [@Stefan_3D_AI](https://x.com/Stefan_3D_AI/status/2125603959650078957) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2125603959650078957/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2125603959650078957?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
@@ -762,27 +774,6 @@ GPT-6 Astra made it look like a poster and even wrote the 3:1 shaft ratio.
 Fable got the cycle right, then shrank it to the middle of the screen 😭
 
 Which one finally explains it?
-```
-
-### Trident god erupting from seafloor comparison
-
-[@kinderlayer](https://x.com/kinderlayer/status/2125995083044356557) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2125995083044356557/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2125995083044356557?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
-
-```text
-this is f*cking unreal - and I made it with one prompt.
-
-a trident god erupting from a cracked seafloor. same prompt, two models: Claude Fable 5.2 vs GPT-6.2 Astra.
-
-the whole method, steal it:
-→ write one scene in plain words
-→ run it through both models in Higgsfield, same settings
-→ drop the two side by side
-
-no editing, no 3D, no skills. that's the entire trick.
-
-bookmark this so you can make your own
-
-so who do you think pulled it off better - Fable or Astra?
 ```
 
 ### Helicopter flying through a storm in Three.js
@@ -880,4 +871,109 @@ Opus went realistic, with glowing iron and sparks spitting out of the turbine.
 GPT-6.2 Astra finished in under 3 minutes and made it look like a textbook page.
 
 GPT-6 Astra left every part floating a few inches from the next one 😭
+```
+
+### Simulations of a shifting manual gearbox
+
+[@HavisT83099](https://x.com/HavisT83099/status/2126811305507958882) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126811305507958882/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2126811305507958882?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+GPT-6 Astra's gear stick is just floating above the gearbox 💀
+
+One prompt: show how a manual gearbox shifts.
+
+🥇 Claude Fable 5.2: $6.27 · 19 min
+🥈 Claude Opus 5.5: $4.11 · 22 min
+🥉 GPT-6.2 Astra: $2.19 · 5 min
+💀 GPT-6 Astra: $1.51 · 8 min
+
+Fable got it. The stick walks the H pattern 1 through 5, every gear it locks lights up orange, and the speedo climbs with each shift.
+
+Opus built the most real looking box, flywheel and all, and it even slips through neutral between shifts like a real one.
+
+GPT-6.2 Astra made it look like a page from a car manual. Clean, but 5th gear only gets you to 72 km/h.
+
+GPT-6 Astra made the whole thing see-through and parked the shifter a few inches above it 😭
+```
+
+### Four AI models building mechanical engines compared
+
+[@kinderlayer](https://x.com/kinderlayer/status/2126996434817781889) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126996434817781889/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2126996434817781889?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+this is f*cking mental - four AIs, two words (build an engine), four completely different machines.
+
+Claude Fable 5.2 · GPT-6.2 Astra · Gemini 4 Neon · Grok 4.7
+
+radial, inline, a tight V... and whatever Grok cooked up in the corner. same prompt, zero edits.
+
+one of these costs way more to run than the rest, and it's not the one you'd guess.
+
+which engine would you actually put in a car?
+```
+
+### Samurai drawing katana on a sakura bridge
+
+[@HavisT83099](https://x.com/HavisT83099/status/2127032777296040337) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127032777296040337/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127032777296040337?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+Blind test. One of these is Claude Opus 5.5, the other is GPT-6.2 Astra.
+
+Same prompt: a samurai on a sakura bridge draws his katana, wind tears the petals off the trees.
+
+Left: 6 min, $5.62
+Right: 28 min, $9.91
+
+No assets, no reference photo, one shot each.
+
+Which one is Opus? Answer drops in the replies in 2 hours 👀
+```
+
+### Walking AT-AT built in Three.js versus Blender
+
+[@EvaahereAi](https://x.com/EvaahereAi/status/2127261627351511096) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127261627351511096/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127261627351511096?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+Why is everyone still using Blender for AI-generated 3D when Three.js exists?
+
+I gave GPT-6.2 Astra the same task twice on XHigh: build a walking AT-AT
+
+Three.js - 48 minutes and $14.86
+Blender - 2 hours 15 minutes and $22.65
+
+Watch both walkers in motion. Which one wins? 👀
+```
+
+### Alhambra Court of the Myrtles at Dusk
+
+[@happycapyai](https://x.com/happycapyai/status/2127711674199371939) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127711674199371939/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127711674199371939?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+The Alhambra’s Court of the Myrtles at dusk. Two models used the same prompt to recreate it in Three.js. Watch the tower’s reflection as you walk along the pool.
+
+Fable 5.2: $34.35
+GPT-6.2 Astra: $16.06
+
+Which courtyard would you rather explore? Full prompt in the replies 👇
+```
+
+### Fushimi Inari torii tunnel rendered in Blender
+
+[@mizugame_22](https://x.com/mizugame_22/status/2127742008999485656) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127742008999485656/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127742008999485656?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 Neon に、同じ1行で「晴れた昼の伏見稲荷」を Blender で作らせました。
+
+頼んだ1行はこれです。
+「木漏れ日の差す晴れた昼の、伏見稲荷大社の千本鳥居を、写真と見まがうほど写実的に。」
+
+上から Fable 5.2、Astra、Neon。どれも自分で Blender を動かして、描いては見て直すのをくり返しています（37回・24回・18回）。
+Fable は木漏れ日の縞が落ちるトンネルの中から、Astra は石灯籠と森の入口から、Neon は石段を上るトンネルを。同じ1行でも、入り方がまるで違いました。
+
+どれがいちばん好きですか。
+
+Same one-line prompt, three AIs: Claude Fable 5.2 (top), GPT-6.2 Astra, Gemini 4 Neon. Fushimi Inari's torii tunnel at sunny noon, built and rendered in Blender.
+
+外から取った素材は CC0（Poly Haven）だけ。曲は合成です。
+全部 Blender（@Blender）。Claude Fable 5.2・GPT-6.2 Astra・Gemini 4 Neon で作りました。
 ```

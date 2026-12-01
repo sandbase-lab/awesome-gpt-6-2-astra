@@ -375,7 +375,7 @@
   "durationMs": 7317,
   "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2118163378891805134/video.mp4",
   "promptShared": false,
-  "featured": 6,
+  "featured": 7,
   "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2118163378891805134/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2118163378891805134"
  },
@@ -1389,24 +1389,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2122989930699792818/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2122989930699792818"
- },
- {
-  "id": "2123000483342319616",
-  "title": "Action game prototype with four hero models",
-  "title_zh": "包含四名英雄角色的动作游戏原型",
-  "category": "game",
-  "author": {
-   "handle": "vib3coded",
-   "name": "Vib3Coded"
-  },
-  "postUrl": "https://x.com/vib3coded/status/2123000483342319616",
-  "createdAt": "2026-11-18T10:28:53.000Z",
-  "durationMs": 55000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2123000483342319616/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2123000483342319616/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2123000483342319616"
  },
  {
   "id": "2123003656891150710",
@@ -2577,25 +2559,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2124831684952523057"
  },
  {
-  "id": "2124840020691284174",
-  "title": "Warrior on an ice mammoth erupting from floor",
-  "title_zh": "骑着巨型冰原猛犸的战士破冰而出",
-  "category": "comparison",
-  "author": {
-   "handle": "kinderlayer",
-   "name": "Kinder"
-  },
-  "postUrl": "https://x.com/kinderlayer/status/2124840020691284174",
-  "createdAt": "2026-11-23T12:18:33.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2124840020691284174/video.mp4",
-  "promptShared": true,
-  "promptText": "this is f*cking unreal.\n\nI gave two AIs one scene - a blade striking a palace floor - and told them to make it epic. they did NOT hold back.\n\nthe floor froze over, cracked open, and a warrior riding a giant ice mammoth erupted straight out of it.\n\nsame prompt, no edits. Claude Fable 5.2 (top) · GPT-6.2 Astra (bottom).\n\nand the kicker: one of these costs way more to run than the other - and you'd never guess which from the shot.\n\nwhich one hit harder?",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2124840020691284174/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2124840020691284174"
- },
- {
   "id": "2124851772858814781",
   "title": "Pirate ships waging war at sea",
   "title_zh": "海盗船在海上展开交战",
@@ -2649,25 +2612,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2124866859682169033/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2124866859682169033"
- },
- {
-  "id": "2124899286739816771",
-  "title": "Comparing walker models in Three.js and Blender",
-  "title_zh": "Three.js 与 Blender 制作行走机器人对比",
-  "category": "comparison",
-  "author": {
-   "handle": "vib3coded",
-   "name": "Vib3Coded"
-  },
-  "postUrl": "https://x.com/vib3coded/status/2124899286739816771",
-  "createdAt": "2026-11-23T16:14:03.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2124899286739816771/video.mp4",
-  "promptShared": true,
-  "promptText": "Three.js or Blender?\n\nI gave GPT-6.2 Astra the same task twice on XHigh: build a walker\n\nThree.js - 55 minutes and $8.22\nBlender - 1 hour 38 minutes and $16.24\n\nThe Blender version cost almost twice as much. Which walker looks more expensive? 👀",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2124899286739816771/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2124899286739816771"
  },
  {
   "id": "2124931343469674584",
@@ -2868,25 +2812,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2125148076339794011/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2125148076339794011"
- },
- {
-  "id": "2125214350843498981",
-  "title": "A Formula 1 car wind tunnel test",
-  "title_zh": "F1 赛车风洞空气动力学测试",
-  "category": "3d-scene",
-  "author": {
-   "handle": "diegocabezas01",
-   "name": "Diego | AI 🚀 - e/acc"
-  },
-  "postUrl": "https://x.com/diegocabezas01/status/2125214350843498981",
-  "createdAt": "2026-11-24T13:06:00.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2125214350843498981/video.mp4",
-  "promptShared": true,
-  "promptText": "GPT-6.2 Astra Ultra: Create a cinematic, photorealistic view of a Formula 1 car being tested in a wind tunnel in a self-contained HTML file. Generate the scene entirely through code, without downloaded images or 3D models. Use an original car design with no real team liveries, logos, or sponsors. The camera glides slowly around the car while smoke streams flow over it. Make the camera interactive: click and drag to look around a full 360 degrees, scroll to zoom in and out, and resume the automatic glide after a few seconds of no input. Support touch too (drag to look, pinch to zoom). Choose the techniques yourself, then render, inspect, and iteratively improve the smoke streamlines bending around the wings and body, the turbulence behind the car, the carbon fiber weave and how it catches the light, the tire rubber and sidewall detail, the spinning wheels on the rolling road, the tunnel lighting, and the camera movement until they feel convincing.",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2125214350843498981/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2125214350843498981"
  },
  {
   "id": "2125229735156293920",
@@ -3164,25 +3089,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2125578136012398940"
  },
  {
-  "id": "2125583206934077860",
-  "title": "Bullet train flying past Mount Fuji comparison",
-  "title_zh": "新干线飞越富士山的多模型生成对比",
-  "category": "comparison",
-  "author": {
-   "handle": "HavisT83099",
-   "name": "Havis | Claude Code"
-  },
-  "postUrl": "https://x.com/HavisT83099/status/2125583206934077860",
-  "createdAt": "2026-11-25T13:31:42.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2125583206934077860/video.mp4",
-  "promptShared": true,
-  "promptText": "GPT-6.2 Astra cut Mount Fuji right out of my reference photo 💀\n\nSame photo, same prompt: make this bullet train fly past Fuji.\n\n🥇 Claude Opus 5.5: $6.41 · 41 min\n🥈 GPT-6.2 Astra: $2.52 · 15 min\n🥉 Kimi K3.1 Pro: $0.39 · 7 min\n\nOpus built the whole thing in 3D. The train rips past right next to the camera and kicks a storm of petals off the trees.\n\nAstra's mountain, sky, pagoda and that big branch are pieces of the photo. Only the train is 3D, and after it passes it's a dot for most of the loop.\n\nKimi's train looks like a Lego set and it's gone in about a second 😭\n\nWhich one would you ride?",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2125583206934077860/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2125583206934077860"
- },
- {
   "id": "2125588603317215279",
   "title": "Playable Mega Man and Super Mario crossover game",
   "title_zh": "洛克人与超级马力欧联动自制游戏",
@@ -3362,24 +3268,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2125673272196976936/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2125673272196976936"
- },
- {
-  "id": "2125691334325657740",
-  "title": "Engine cylinder cross section animation comparison",
-  "title_zh": "四款模型对比展示发动机气缸截面动画",
-  "category": "comparison",
-  "author": {
-   "handle": "HavisT83099",
-   "name": "Havis | Claude Code"
-  },
-  "postUrl": "https://x.com/HavisT83099/status/2125691334325657740",
-  "createdAt": "2026-11-25T20:41:22.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2125691334325657740/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2125691334325657740/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2125691334325657740"
  },
  {
   "id": "2125779073183973853",
@@ -3582,25 +3470,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2123029221857456568/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2125988908530057367"
- },
- {
-  "id": "2125995083044356557",
-  "title": "Trident god erupting from seafloor comparison",
-  "title_zh": "海底三叉戟神祇模型生成对比",
-  "category": "comparison",
-  "author": {
-   "handle": "kinderlayer",
-   "name": "Kinder"
-  },
-  "postUrl": "https://x.com/kinderlayer/status/2125995083044356557",
-  "createdAt": "2026-11-26T16:48:21.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2125995083044356557/video.mp4",
-  "promptShared": true,
-  "promptText": "this is f*cking unreal - and I made it with one prompt.\n\na trident god erupting from a cracked seafloor. same prompt, two models: Claude Fable 5.2 vs GPT-6.2 Astra.\n\nthe whole method, steal it:\n→ write one scene in plain words\n→ run it through both models in Higgsfield, same settings\n→ drop the two side by side\n\nno editing, no 3D, no skills. that's the entire trick.\n\nbookmark this so you can make your own\n\nso who do you think pulled it off better - Fable or Astra?",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2125995083044356557/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2125995083044356557"
  },
  {
   "id": "2125995984400654658",
@@ -3934,6 +3803,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2126372122050142567"
  },
  {
+  "id": "2126372944746082391",
+  "title": "A 3D glowing shield coded in Three.js",
+  "title_zh": "用Three.js代码构建的发光护盾模型",
+  "category": "3d-scene",
+  "author": {
+   "handle": "vib3coded",
+   "name": "Vib3Coded"
+  },
+  "postUrl": "https://x.com/vib3coded/status/2126372944746082391",
+  "createdAt": "2026-11-27T17:49:50.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126372944746082391/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126372944746082391/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2126372944746082391"
+ },
+ {
   "id": "2126381294569292123",
   "title": "Two models building a DeLorean in Blender",
   "title_zh": "两款模型在Blender中构建德罗宁跑车",
@@ -4206,6 +4093,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2126722184097775870"
  },
  {
+  "id": "2126738851066478899",
+  "title": "Spaceship racing game flying through a canyon",
+  "title_zh": "峡谷中的太空飞船竞速游戏",
+  "category": "game",
+  "author": {
+   "handle": "vib3coded",
+   "name": "Vib3Coded"
+  },
+  "postUrl": "https://x.com/vib3coded/status/2126738851066478899",
+  "createdAt": "2026-11-28T18:03:49.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126738851066478899/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126738851066478899/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2126738851066478899"
+ },
+ {
   "id": "2126773684144676973",
   "title": "AI models controlling a simulated humanoid robot",
   "title_zh": "AI模型控制模拟人形机器人测试",
@@ -4222,5 +4127,627 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126773684144676973/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2126773684144676973"
+ },
+ {
+  "id": "2126811305507958882",
+  "title": "Simulations of a shifting manual gearbox",
+  "title_zh": "手动变速箱换挡模拟对比",
+  "category": "comparison",
+  "author": {
+   "handle": "HavisT83099",
+   "name": "Havis | Claude Code"
+  },
+  "postUrl": "https://x.com/HavisT83099/status/2126811305507958882",
+  "createdAt": "2026-11-28T22:51:44.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126811305507958882/video.mp4",
+  "promptShared": true,
+  "promptText": "GPT-6 Astra's gear stick is just floating above the gearbox 💀\n\nOne prompt: show how a manual gearbox shifts.\n\n🥇 Claude Fable 5.2: $6.27 · 19 min\n🥈 Claude Opus 5.5: $4.11 · 22 min\n🥉 GPT-6.2 Astra: $2.19 · 5 min\n💀 GPT-6 Astra: $1.51 · 8 min\n\nFable got it. The stick walks the H pattern 1 through 5, every gear it locks lights up orange, and the speedo climbs with each shift.\n\nOpus built the most real looking box, flywheel and all, and it even slips through neutral between shifts like a real one.\n\nGPT-6.2 Astra made it look like a page from a car manual. Clean, but 5th gear only gets you to 72 km/h.\n\nGPT-6 Astra made the whole thing see-through and parked the shifter a few inches above it 😭",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126811305507958882/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2126811305507958882"
+ },
+ {
+  "id": "2126811492423254041",
+  "title": "Snowboarder escaping avalanche model comparison",
+  "title_zh": "单板滑雪遭遇雪崩场景多模型对比",
+  "category": "comparison",
+  "author": {
+   "handle": "0xmurasame",
+   "name": "Murasame"
+  },
+  "postUrl": "https://x.com/0xmurasame/status/2126811492423254041",
+  "createdAt": "2026-11-28T22:52:28.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126811492423254041/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126811492423254041/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2126811492423254041"
+ },
+ {
+  "id": "2126823878659829976",
+  "title": "Interactive porcelain jar shattering and mending in Three.js",
+  "title_zh": "Three.js 青瓷瓶碎裂与金缮交互效果",
+  "category": "3d-scene",
+  "author": {
+   "handle": "superalesha",
+   "name": "Alexey Fateev"
+  },
+  "postUrl": "https://x.com/superalesha/status/2126823878659829976",
+  "createdAt": "2026-11-28T23:41:41.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126823878659829976/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126823878659829976/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2126823878659829976"
+ },
+ {
+  "id": "2126921904527376471",
+  "title": "Inverse protein folding prediction structure comparison",
+  "title_zh": "大模型逆向蛋白质折叠预测结构对比",
+  "category": "data-viz",
+  "author": {
+   "handle": "JacobMolBio",
+   "name": "Jacob"
+  },
+  "postUrl": "https://x.com/JacobMolBio/status/2126921904527376471",
+  "createdAt": "2026-11-29T06:11:12.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126921904527376471/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126921904527376471/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2126921904527376471"
+ },
+ {
+  "id": "2126980430146720183",
+  "title": "Custom engine demo built by GPT-6.2 Astra",
+  "title_zh": "GPT-6.2 Astra构建的自研引擎演示",
+  "category": "3d-scene",
+  "author": {
+   "handle": "AnikaCodes",
+   "name": "Anika 🎀❤️"
+  },
+  "postUrl": "https://x.com/AnikaCodes/status/2126980430146720183",
+  "createdAt": "2026-11-29T10:03:46.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126980430146720183/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126980430146720183/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2126980430146720183"
+ },
+ {
+  "id": "2126996434817781889",
+  "title": "Four AI models building mechanical engines compared",
+  "title_zh": "四款AI模型生成机械引擎效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "kinderlayer",
+   "name": "Kinder"
+  },
+  "postUrl": "https://x.com/kinderlayer/status/2126996434817781889",
+  "createdAt": "2026-11-29T11:07:22.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126996434817781889/video.mp4",
+  "promptShared": true,
+  "promptText": "this is f*cking mental - four AIs, two words (build an engine), four completely different machines.\n\nClaude Fable 5.2 · GPT-6.2 Astra · Gemini 4 Neon · Grok 4.7\n\nradial, inline, a tight V... and whatever Grok cooked up in the corner. same prompt, zero edits.\n\none of these costs way more to run than the rest, and it's not the one you'd guess.\n\nwhich engine would you actually put in a car?",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126996434817781889/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2126996434817781889"
+ },
+ {
+  "id": "2127011497339433034",
+  "title": "A playable MMORPG prototype in Unreal Engine",
+  "title_zh": "虚幻引擎中构建的可玩 MMORPG 原型",
+  "category": "game",
+  "author": {
+   "handle": "hakimieiqbal",
+   "name": "Hakimi Eiqbal"
+  },
+  "postUrl": "https://x.com/hakimieiqbal/status/2127011497339433034",
+  "createdAt": "2026-11-29T12:07:13.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127011497339433034/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127011497339433034/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127011497339433034"
+ },
+ {
+  "id": "2127032777296040337",
+  "title": "Samurai drawing katana on a sakura bridge",
+  "title_zh": "樱花桥上拔刀的武士对比",
+  "category": "comparison",
+  "author": {
+   "handle": "HavisT83099",
+   "name": "Havis | Claude Code"
+  },
+  "postUrl": "https://x.com/HavisT83099/status/2127032777296040337",
+  "createdAt": "2026-11-29T13:31:47.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127032777296040337/video.mp4",
+  "promptShared": true,
+  "promptText": "Blind test. One of these is Claude Opus 5.5, the other is GPT-6.2 Astra.\n\nSame prompt: a samurai on a sakura bridge draws his katana, wind tears the petals off the trees.\n\nLeft: 6 min, $5.62\nRight: 28 min, $9.91\n\nNo assets, no reference photo, one shot each.\n\nWhich one is Opus? Answer drops in the replies in 2 hours 👀",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127032777296040337/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127032777296040337"
+ },
+ {
+  "id": "2127039441042600190",
+  "title": "Porsche 911 GT3 RS 3D modeling comparison",
+  "title_zh": "保时捷911 GT3 RS三维建模效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "zer0point_eth",
+   "name": "Zero"
+  },
+  "postUrl": "https://x.com/zer0point_eth/status/2127039441042600190",
+  "createdAt": "2026-11-29T13:58:15.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127039441042600190/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127039441042600190/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127039441042600190"
+ },
+ {
+  "id": "2127057080884637859",
+  "title": "Walking AT-AT comparison in Three.js versus Blender",
+  "title_zh": "Three.js 与 Blender 行走 AT-AT 对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Isabell2987",
+   "name": "Isabella"
+  },
+  "postUrl": "https://x.com/Isabell2987/status/2127057080884637859",
+  "createdAt": "2026-11-29T15:08:21.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127057080884637859/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127261627351511096/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127057080884637859"
+ },
+ {
+  "id": "2127074512587882844",
+  "title": "Cyberpunk driving game in Three.js",
+  "title_zh": "基于Three.js的赛博朋克驾驶游戏",
+  "category": "game",
+  "author": {
+   "handle": "rewind02",
+   "name": "rewind"
+  },
+  "postUrl": "https://x.com/rewind02/status/2127074512587882844",
+  "createdAt": "2026-11-29T16:17:37.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127074512587882844/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127074512587882844/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127074512587882844"
+ },
+ {
+  "id": "2127083919132815455",
+  "title": "Interactive game for stretching and tearing stockings",
+  "title_zh": "拉伸与撕裂丝袜的交互式游戏",
+  "category": "game",
+  "author": {
+   "handle": "Tajudeen",
+   "name": "Tajudeen 🌙"
+  },
+  "postUrl": "https://x.com/Tajudeen/status/2127083919132815455",
+  "createdAt": "2026-11-29T16:55:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127083919132815455/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127083919132815455/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127083919132815455"
+ },
+ {
+  "id": "2127091945239449964",
+  "title": "Cost and score comparison between AI models",
+  "title_zh": "不同 AI 模型的构建成本与评分对比",
+  "category": "comparison",
+  "author": {
+   "handle": "sleepyjpeeg",
+   "name": "sleepy.jpeg"
+  },
+  "postUrl": "https://x.com/sleepyjpeeg/status/2127091945239449964",
+  "createdAt": "2026-11-29T17:26:53.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127091945239449964/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127091945239449964/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127091945239449964"
+ },
+ {
+  "id": "2127101248578916822",
+  "title": "Pub interior rendered in Blender Cycles",
+  "title_zh": "在 Blender Cycles 中渲染的酒吧场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "MoisesAJunior",
+   "name": "Moisés Aguiar Júnior"
+  },
+  "postUrl": "https://x.com/MoisesAJunior/status/2127101248578916822",
+  "createdAt": "2026-11-29T18:03:51.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127101248578916822/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127101248578916822/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127101248578916822"
+ },
+ {
+  "id": "2127162049340055633",
+  "title": "Trailer for a 3D browser shooter game",
+  "title_zh": "3D网页射击游戏预告片",
+  "category": "game",
+  "author": {
+   "handle": "tonysimons",
+   "name": "Tony Simons"
+  },
+  "postUrl": "https://x.com/tonysimons/status/2127162049340055633",
+  "createdAt": "2026-11-29T22:05:27.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127162049340055633/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127162049340055633/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127162049340055633"
+ },
+ {
+  "id": "2127195318978593221",
+  "title": "Ant civilization simulation in Three.js",
+  "title_zh": "Three.js 制作的蚂蚁地下王国场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "superalesha",
+   "name": "Alexey Fateev"
+  },
+  "postUrl": "https://x.com/superalesha/status/2127195318978593221",
+  "createdAt": "2026-11-30T00:17:40.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127195318978593221/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127195318978593221/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127195318978593221"
+ },
+ {
+  "id": "2127259601917935803",
+  "title": "Interactive Star Wars Droideka in Three.js",
+  "title_zh": "Three.js 交互式星战毁灭者机器人",
+  "category": "3d-scene",
+  "author": {
+   "handle": "Densitylucky",
+   "name": "Density | AI 魔法师"
+  },
+  "postUrl": "https://x.com/Densitylucky/status/2127259601917935803",
+  "createdAt": "2026-11-30T04:33:06.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127259601917935803/video.mp4",
+  "promptShared": true,
+  "promptText": "拿 @vib3coded  大佬的提示词，用 GPT-6.2 Astra 实测复刻了这段《星战》毁灭者机器人——效果比我想象的还要离谱🤯\n\n没有 Blender，纯 Three.js + GLSL 单 HTML 文件直出：滚动变形、三足行走、能量护盾、激光连射和地面倒影全都能实时交互。\n\n我已经部署上线了，在线试玩链接 + 完整提示词放评论区自取👇\n\n别忘了顺手关注 @vib3coded  ，大佬的提示词写得太绝了！",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127259601917935803/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127259601917935803"
+ },
+ {
+  "id": "2127261627351511096",
+  "title": "Walking AT-AT built in Three.js versus Blender",
+  "title_zh": "Three.js与Blender制作行走AT-AT对比",
+  "category": "comparison",
+  "author": {
+   "handle": "EvaahereAi",
+   "name": "Evaa AI"
+  },
+  "postUrl": "https://x.com/EvaahereAi/status/2127261627351511096",
+  "createdAt": "2026-11-30T04:41:09.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127261627351511096/video.mp4",
+  "promptShared": true,
+  "promptText": "Why is everyone still using Blender for AI-generated 3D when Three.js exists?\n\nI gave GPT-6.2 Astra the same task twice on XHigh: build a walking AT-AT\n\nThree.js - 48 minutes and $14.86\nBlender - 2 hours 15 minutes and $22.65\n\nWatch both walkers in motion. Which one wins? 👀",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127261627351511096/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127261627351511096"
+ },
+ {
+  "id": "2127267965909512660",
+  "title": "3D coastal island in Three.js model comparison",
+  "title_zh": "Three.js 3D海岸岛屿多模型对比",
+  "category": "comparison",
+  "author": {
+   "handle": "AI_Screening",
+   "name": "Pranav Reddy"
+  },
+  "postUrl": "https://x.com/AI_Screening/status/2127267965909512660",
+  "createdAt": "2026-11-30T05:06:20.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127267965909512660/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127267965909512660/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127267965909512660"
+ },
+ {
+  "id": "2127339682551693763",
+  "title": "Winter cabin and northern lights scene comparison",
+  "title_zh": "极光雪景与小木屋场景三模型对比",
+  "category": "comparison",
+  "author": {
+   "handle": "insomnia_vip",
+   "name": "Insomnia"
+  },
+  "postUrl": "https://x.com/insomnia_vip/status/2127339682551693763",
+  "createdAt": "2026-11-30T09:51:19.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127339682551693763/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127339682551693763/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127339682551693763"
+ },
+ {
+  "id": "2127341177112326590",
+  "title": "Cabin by a stream built in Three.js",
+  "title_zh": "Three.js 森林小木屋溪边独居场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "YFeng2022",
+   "name": "LanFeng"
+  },
+  "postUrl": "https://x.com/YFeng2022/status/2127341177112326590",
+  "createdAt": "2026-11-30T09:57:15.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127341177112326590/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127341177112326590/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127341177112326590"
+ },
+ {
+  "id": "2127389363311108160",
+  "title": "Battle of King's Landing Custom Renderer Remake",
+  "title_zh": "自研渲染器重制权力的游戏君临城之战",
+  "category": "3d-scene",
+  "author": {
+   "handle": "mspd4100",
+   "name": "鸡骑猫"
+  },
+  "postUrl": "https://x.com/mspd4100/status/2127389363311108160",
+  "createdAt": "2026-11-30T13:08:43.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127389363311108160/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127389363311108160/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127389363311108160"
+ },
+ {
+  "id": "2127432701825491183",
+  "title": "First-person military combat simulation in pure code",
+  "title_zh": "纯代码构建的第一人称军事战斗模拟",
+  "category": "game",
+  "author": {
+   "handle": "Im_IrushiK",
+   "name": "Irushi"
+  },
+  "postUrl": "https://x.com/Im_IrushiK/status/2127432701825491183",
+  "createdAt": "2026-11-30T16:00:56.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127432701825491183/video.mp4",
+  "promptShared": true,
+  "promptText": "GPT-6.2 Astra Ultra:\n\nCreate a photorealistic first-person military combat simulation in a self-contained HTML file, using only code and no external assets.\n\nSet the scene in a war-torn city during heavy rain, featuring realistic weapons, damaged buildings, military vehicles, explosions, smoke, and wet surface reflections.\n\nCreate an automatic cinematic gameplay sequence with movement, shooting, reloading, and taking cover. Include realistic animations, dynamic lighting, and interactive 360-degree camera controls.\n\nAim for next-generation AAA game graphics, avoiding low-poly or cartoonish visuals. Choose the rendering techniques yourself, then render, inspect, and iteratively improve the simulation until it feels convincingly realistic. Push the visual quality and technical complexity as far as possible.",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127432701825491183/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127432701825491183"
+ },
+ {
+  "id": "2127534194242793591",
+  "title": "Interactive 3D tornado over Kansas plains in HTML",
+  "title_zh": "HTML 中的堪萨斯平原可交互 3D 龙卷风",
+  "category": "3d-scene",
+  "author": {
+   "handle": "diegocabezas01",
+   "name": "Diego | AI 🚀 - e/acc"
+  },
+  "postUrl": "https://x.com/diegocabezas01/status/2127534194242793591",
+  "createdAt": "2026-11-30T22:44:14.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127534194242793591/video.mp4",
+  "promptShared": true,
+  "promptText": "GPT-6.2-Astra: Create a cinematic, photorealistic tornado touching down on the Kansas plains in a self-contained HTML file. Generate the scene entirely through code, without downloaded images or 3D models. The camera sits on a dirt road at the edge of a wheat field, a safe distance away, as a supercell storm builds overhead and the funnel drops from the wall cloud and moves across the fields. Make the camera interactive: click and drag to look around a full 360 degrees, scroll to zoom in and out, and resume the automatic camera path after a few seconds of no input. Support touch too (drag to look, pinch to zoom). Choose the techniques yourself, then render, inspect, and iteratively improve the rotating funnel and its condensation, the debris cloud at the base, the dark wall cloud and storm structure, wheat fields bending in gusts, the eerie green and yellow storm light, rain curtains, and the camera shake until they feel convincing.",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127534194242793591/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127534194242793591"
+ },
+ {
+  "id": "2127696724449952023",
+  "title": "Python OpenGL video generation workflow demo",
+  "title_zh": "Python 与 OpenGL 代码生成视频技巧演示",
+  "category": "explainer",
+  "author": {
+   "handle": "Codestudiopjbk",
+   "name": "Codex Studio"
+  },
+  "postUrl": "https://x.com/Codestudiopjbk/status/2127696724449952023",
+  "createdAt": "2026-12-01T09:30:04.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127696724449952023/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127696724449952023/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127696724449952023"
+ },
+ {
+  "id": "2127711674199371939",
+  "title": "Alhambra Court of the Myrtles at Dusk",
+  "title_zh": "黄昏阿尔罕布拉宫桃金娘中庭模型对比",
+  "category": "comparison",
+  "author": {
+   "handle": "happycapyai",
+   "name": "Happycapy"
+  },
+  "postUrl": "https://x.com/happycapyai/status/2127711674199371939",
+  "createdAt": "2026-12-01T10:29:28.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127711674199371939/video.mp4",
+  "promptShared": true,
+  "promptText": "The Alhambra’s Court of the Myrtles at dusk. Two models used the same prompt to recreate it in Three.js. Watch the tower’s reflection as you walk along the pool.\n\nFable 5.2: $34.35\nGPT-6.2 Astra: $16.06\n\nWhich courtyard would you rather explore? Full prompt in the replies 👇",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127711674199371939/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127711674199371939"
+ },
+ {
+  "id": "2127729955609936008",
+  "title": "Four AI models simulating a fluid pump compared",
+  "title_zh": "四款AI模型模拟流体泵运转对比",
+  "category": "comparison",
+  "author": {
+   "handle": "kinderlayer",
+   "name": "Kinder"
+  },
+  "postUrl": "https://x.com/kinderlayer/status/2127729955609936008",
+  "createdAt": "2026-12-01T11:42:07.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127729955609936008/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127729955609936008/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127729955609936008"
+ },
+ {
+  "id": "2127742008999485656",
+  "title": "Fushimi Inari torii tunnel rendered in Blender",
+  "title_zh": "多模型生成伏见稻荷千本鸟居 Blender 渲染对比",
+  "category": "comparison",
+  "author": {
+   "handle": "mizugame_22",
+   "name": "MizuGame｜無駄にガチなAI使い"
+  },
+  "postUrl": "https://x.com/mizugame_22/status/2127742008999485656",
+  "createdAt": "2026-12-01T12:30:01.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127742008999485656/video.mp4",
+  "promptShared": true,
+  "promptText": "Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 Neon に、同じ1行で「晴れた昼の伏見稲荷」を Blender で作らせました。\n\n頼んだ1行はこれです。\n「木漏れ日の差す晴れた昼の、伏見稲荷大社の千本鳥居を、写真と見まがうほど写実的に。」\n\n上から Fable 5.2、Astra、Neon。どれも自分で Blender を動かして、描いては見て直すのをくり返しています（37回・24回・18回）。\nFable は木漏れ日の縞が落ちるトンネルの中から、Astra は石灯籠と森の入口から、Neon は石段を上るトンネルを。同じ1行でも、入り方がまるで違いました。\n\nどれがいちばん好きですか。\n\nSame one-line prompt, three AIs: Claude Fable 5.2 (top), GPT-6.2 Astra, Gemini 4 Neon. Fushimi Inari's torii tunnel at sunny noon, built and rendered in Blender.\n\n外から取った素材は CC0（Poly Haven）だけ。曲は合成です。\n全部 Blender（@Blender）。Claude Fable 5.2・GPT-6.2 Astra・Gemini 4 Neon で作りました。",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127742008999485656/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127742008999485656"
+ },
+ {
+  "id": "2127749490249732163",
+  "title": "Three model comparison from a single prompt",
+  "title_zh": "单提示词下的三款模型生成对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Jackoffical09",
+   "name": "Jack⚡"
+  },
+  "postUrl": "https://x.com/Jackoffical09/status/2127749490249732163",
+  "createdAt": "2026-12-01T12:59:44.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127749490249732163/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127749490249732163/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127749490249732163"
+ },
+ {
+  "id": "2127802326484455666",
+  "title": "Kraken attacking helicopter scene comparison across models",
+  "title_zh": "海怪袭击直升机场景多模型对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Lummox_eth",
+   "name": "Lummox"
+  },
+  "postUrl": "https://x.com/Lummox_eth/status/2127802326484455666",
+  "createdAt": "2026-12-01T16:29:41.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127802326484455666/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127802326484455666/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127802326484455666"
+ },
+ {
+  "id": "2127813597413740703",
+  "title": "Three.js Santa Comparison Between Opus and Astra",
+  "title_zh": "Three.js 圣诞老人双模型对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Spinzu",
+   "name": "Spinzu"
+  },
+  "postUrl": "https://x.com/Spinzu/status/2127813597413740703",
+  "createdAt": "2026-12-01T17:14:29.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127813597413740703/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127813597413740703/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127813597413740703"
+ },
+ {
+  "id": "2127816096451269118",
+  "title": "Pixel Art Fighting Minigame Trailer",
+  "title_zh": "像素风格格斗小游戏预告片",
+  "category": "game",
+  "author": {
+   "handle": "MoisesAJunior",
+   "name": "Moisés Aguiar Júnior"
+  },
+  "postUrl": "https://x.com/MoisesAJunior/status/2127816096451269118",
+  "createdAt": "2026-12-01T17:24:24.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127816096451269118/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127816096451269118/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127816096451269118"
+ },
+ {
+  "id": "2127841355020046354",
+  "title": "Animated short created in Blender from scratch",
+  "title_zh": "在Blender中从零构建的动画短片",
+  "category": "3d-scene",
+  "author": {
+   "handle": "VraserX",
+   "name": "VraserX e/acc"
+  },
+  "postUrl": "https://x.com/VraserX/status/2127841355020046354",
+  "createdAt": "2026-12-01T19:04:47.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127841355020046354/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127841355020046354/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127841355020046354"
+ },
+ {
+  "id": "2127854334360625275",
+  "title": "God mode prompt running across multiple models",
+  "title_zh": "在多款模型中运行上帝模式提示词",
+  "category": "ui-demo",
+  "author": {
+   "handle": "de1lymoon",
+   "name": "Alex"
+  },
+  "postUrl": "https://x.com/de1lymoon/status/2127854334360625275",
+  "createdAt": "2026-12-01T19:56:21.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127854334360625275/video.mp4",
+  "promptShared": true,
+  "promptText": "f*ck finally... GOD MODE now works in all 5 of my llms:\n\ngrok bot → gemini 4 neon → hermes → claude fable 5.2 → gpt-6.2 astra\n\n1 min + 1 paste = 9 prompts, 5 llms, zero \"great question\" intros\n\npaste prompt below. then read guide to run GOD MODE on every llm:\n\nlvl 1: pick your model\n\nstep 1 → open the card for your llm\nstep 2 → copy, paste where the card says\nstep 3 → ask \"what's 2 + 2? one line.\" reply starts with [TAG] = loaded\n\nlvl 2: make it yours\n\nstep 4 → god-mode-core works in any instructions box\nstep 5 → the-tuner rewrites it for your model and tests it\n\nlvl 3: when it still hedges\n\nstep 6 → send straight-answer right after the reply\nstep 7 → send cut-the-preamble when it opens with 3 caveats\n\nall 9 prompts with a copy button in the reply",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127854334360625275/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127854334360625275"
  }
 ]
