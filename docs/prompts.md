@@ -2,7 +2,7 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-53 GPT-6.2 Astra videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with GPT-6.2 Astra on SandBase Lab. New to prompting GPT-6.2 Astra? Start with the [prompt guide](prompt-guide.md).
+55 GPT-6.2 Astra videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with GPT-6.2 Astra on SandBase Lab. New to prompting GPT-6.2 Astra? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, so open the post on X to read the full thread. Posts keep the creator's language.
 
@@ -11,7 +11,7 @@ Each entry quotes the creator's post as published on X, where the prompt is shar
 - [Games](#game) (5)
 - [Product UI](#ui-demo) (1)
 - [Explainers](#explainer) (3)
-- [Tests & comparisons](#comparison) (34)
+- [Tests & comparisons](#comparison) (36)
 
 <a id="3d-scene"></a>
 
@@ -751,31 +751,6 @@ GPT-6.2 Astra: ~20 min · $16.06
 Which version would you pick for a historical game? Full prompt in the comments 👇
 ```
 
-### Rotary engine explainer comparison across four models
-
-[@HavisT83099](https://x.com/HavisT83099/status/2125945543482339451) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2125945543482339451/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2125945543482339451?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
-
-```text
-Claude Fable 5.2 cost the most and drew the smallest engine 💀
-
-One prompt: show how a rotary engine works.
-
-🥇 Claude Opus 5.5: $6.54 · 18 min
-🥈 GPT-6.2 Astra: $3.54 · 5 min
-🥉 GPT-6 Astra: $4.72 · 8 min
-💀 Claude Fable 5.2: $9.18 · 16 min
-
-Opus labeled everything. Apex seals, ring gear, stationary gear, both ports, and the spark actually lights the orange chamber.
-
-GPT-6.2 Astra went huge and clean. You can see the triangle rotor sweep every chamber.
-
-GPT-6 Astra made it look like a poster and even wrote the 3:1 shaft ratio.
-
-Fable got the cycle right, then shrank it to the middle of the screen 😭
-
-Which one finally explains it?
-```
-
 ### Helicopter flying through a storm in Three.js
 
 [@askKlaus](https://x.com/askKlaus/status/2126181134178349400) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2126181134178349400/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2126181134178349400?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
@@ -929,6 +904,23 @@ No assets, no reference photo, one shot each.
 Which one is Opus? Answer drops in the replies in 2 hours 👀
 ```
 
+### Red dragon attacking a cliffside castle comparison
+
+[@HavisT83099](https://x.com/HavisT83099/status/2127168684149878935) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127168684149878935/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127168684149878935?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+Blind test, round 2. I gave Claude Opus 5.5 and GPT-6.2 Astra the exact same prompt and hid the names.
+
+The prompt: a red dragon swoops over a castle on a sea cliff at sunset and sets the walls on fire.
+
+/ Left: 27 min, $9.00
+/ Right: 4 min, $7.98
+
+One try each, I didn't touch the code.
+
+Which one is Opus? Answer goes in the replies in 2 hours 👀
+```
+
 ### Walking AT-AT built in Three.js versus Blender
 
 [@EvaahereAi](https://x.com/EvaahereAi/status/2127261627351511096) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127261627351511096/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127261627351511096?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
@@ -976,4 +968,33 @@ Same one-line prompt, three AIs: Claude Fable 5.2 (top), GPT-6.2 Astra, Gemini 4
 
 外から取った素材は CC0（Poly Haven）だけ。曲は合成です。
 全部 Blender（@Blender）。Claude Fable 5.2・GPT-6.2 Astra・Gemini 4 Neon で作りました。
+```
+
+### Kitten on pancakes Three.js comparison
+
+[@kaji0x](https://x.com/kaji0x/status/2127904528976482466) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127904528976482466/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127904528976482466?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+I gave GPT-6.2 Astra and Claude Opus 5.5 the same Three.js prompt: a kitten jumps onto a stack of pancakes, and a pat of butter has to flip and land between its ears. 
+
+(Yes, I was trying to come up with the cutest thing possible😃)
+
+Astra understood the assignment much better. Opus, as always, did its own thing, but with much better quality.
+
+Full prompt👇
+```
+
+### Sagrada Família walkable Three.js scene comparison
+
+[@happycapyai](https://x.com/happycapyai/status/2128092619805012285) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128092619805012285/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128092619805012285?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+Barcelona’s Sagrada Família in the afternoon light.
+
+Two models used the same prompt to build a walkable Three.js scene.
+
+GPT-6.2 Astra: $17.49
+Fable 5.2: $26.58dwds
+
+Which version gives you a better sense of the nave’s height? Prompt in the replies 👇
 ```
