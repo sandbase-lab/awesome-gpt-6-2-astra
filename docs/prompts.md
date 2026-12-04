@@ -2,7 +2,7 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-55 GPT-6.2 Astra videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with GPT-6.2 Astra on SandBase Lab. New to prompting GPT-6.2 Astra? Start with the [prompt guide](prompt-guide.md).
+58 GPT-6.2 Astra videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with GPT-6.2 Astra on SandBase Lab. New to prompting GPT-6.2 Astra? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, so open the post on X to read the full thread. Posts keep the creator's language.
 
@@ -11,7 +11,7 @@ Each entry quotes the creator's post as published on X, where the prompt is shar
 - [Games](#game) (5)
 - [Product UI](#ui-demo) (1)
 - [Explainers](#explainer) (3)
-- [Tests & comparisons](#comparison) (36)
+- [Tests & comparisons](#comparison) (39)
 
 <a id="3d-scene"></a>
 
@@ -997,4 +997,68 @@ GPT-6.2 Astra: $17.49
 Fable 5.2: $26.58dwds
 
 Which version gives you a better sense of the nave’s height? Prompt in the replies 👇
+```
+
+### Highway racing game comparison between two AI models
+
+[@krypxbt](https://x.com/krypxbt/status/2128259137066659939) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128259137066659939/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128259137066659939?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+gave gpt-6.2 astra and fable 5.2 the same prompt
+
+"build a highway racing game"
+
+same prompt. both from scratch
+
+astra: 34 min, $6.71
+fable 5.2: 47 min, $12.40
+
+astra built a sunny coastal highway
+palm trees, wet asphalt, locked at ~160
+
+fable built a whole city at sunset
+skyscrapers, trucks, a x10 combo, 190+ on the speedo
+and a tunnel nobody asked for
+
+score went 10k → 69k in 18 seconds
+
+astra was faster and cheaper
+fable built a world
+
+raw split in the video
+
+is a tunnel worth $5.69?
+```
+
+### A snowcat in a blizzard at night
+
+[@0xLupenn](https://x.com/0xLupenn/status/2128492068553019447) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128492068553019447/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128492068553019447?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+Caterpillar charges $800,000 for one real snowcat. A 19-year-old freelancer on Fiverr just built two for a client using nothing but AI - and the whole job cost him $0.83 in API calls
+
+Claude Opus 5.6 vs GPT-6.2 Astra. One prompt - snowcat in a blizzard at night. Astra came back in 20 minutes with a red PistenBully and a front plow cutting through snow. Opus took 37 and built a yellow industrial groomer with exhaust smoke and snow flying off the blade in real time
+
+Particle physics on every snowflake, volumetric lighting through the storm, drone camera orbiting the scene. No 3D artist, no render farm, no $10,000 Blender license. Two prompts and a lunch break
+
+A VFX studio would quote you $15,000 and three weeks for one of these. This kid sold both before dinner
+```
+
+### Knight and giant wolf on a frozen lake
+
+[@Lummox_eth](https://x.com/Lummox_eth/status/2128510534701998093) · [Watch](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128510534701998093/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128510534701998093?utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+I asked 4 AI models to build the same fantasy game scene:
+
+One knight. One giant wolf. A frozen lake. 🐺⚔️
+
+🥇 Fable 5.2 — 28 min · $18
+🥈 GPT-6.2 Astra — 36 min · $24
+🥉 Kimi — 49 min · $32
+💀 Opus 5.5 — 63 min · $41
+
+The cheapest looks like a game I’d actually play.
+
+Which one are you booting up? 👀
 ```

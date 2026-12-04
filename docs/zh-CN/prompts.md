@@ -2,7 +2,7 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 55 条 GPT-6.2 Astra 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 GPT-6.2 Astra 一键 **复刻**。第一次写 GPT-6.2 Astra 提示词？先看 [提示词写法](prompt-guide.md)。
+共 58 条 GPT-6.2 Astra 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 GPT-6.2 Astra 一键 **复刻**。第一次写 GPT-6.2 Astra 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，请打开 X 原帖查看完整讨论串。帖子原文保留作者语言。
 
@@ -11,7 +11,7 @@
 - [游戏](#game) (5)
 - [产品界面](#ui-demo) (1)
 - [讲解](#explainer) (3)
-- [测试对比](#comparison) (36)
+- [测试对比](#comparison) (39)
 
 <a id="3d-scene"></a>
 
@@ -997,4 +997,68 @@ GPT-6.2 Astra: $17.49
 Fable 5.2: $26.58dwds
 
 Which version gives you a better sense of the nave’s height? Prompt in the replies 👇
+```
+
+### 两款 AI 模型的高速赛车游戏对比
+
+[@krypxbt](https://x.com/krypxbt/status/2128259137066659939) · [观看](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128259137066659939/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128259137066659939?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+gave gpt-6.2 astra and fable 5.2 the same prompt
+
+"build a highway racing game"
+
+same prompt. both from scratch
+
+astra: 34 min, $6.71
+fable 5.2: 47 min, $12.40
+
+astra built a sunny coastal highway
+palm trees, wet asphalt, locked at ~160
+
+fable built a whole city at sunset
+skyscrapers, trucks, a x10 combo, 190+ on the speedo
+and a tunnel nobody asked for
+
+score went 10k → 69k in 18 seconds
+
+astra was faster and cheaper
+fable built a world
+
+raw split in the video
+
+is a tunnel worth $5.69?
+```
+
+### 暴风雪夜中的雪地车
+
+[@0xLupenn](https://x.com/0xLupenn/status/2128492068553019447) · [观看](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128492068553019447/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128492068553019447?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+Caterpillar charges $800,000 for one real snowcat. A 19-year-old freelancer on Fiverr just built two for a client using nothing but AI - and the whole job cost him $0.83 in API calls
+
+Claude Opus 5.6 vs GPT-6.2 Astra. One prompt - snowcat in a blizzard at night. Astra came back in 20 minutes with a red PistenBully and a front plow cutting through snow. Opus took 37 and built a yellow industrial groomer with exhaust smoke and snow flying off the blade in real time
+
+Particle physics on every snowflake, volumetric lighting through the storm, drone camera orbiting the scene. No 3D artist, no render farm, no $10,000 Blender license. Two prompts and a lunch break
+
+A VFX studio would quote you $15,000 and three weeks for one of these. This kid sold both before dinner
+```
+
+### 冰湖上的骑士与巨狼场景
+
+[@Lummox_eth](https://x.com/Lummox_eth/status/2128510534701998093) · [观看](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128510534701998093/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128510534701998093?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+I asked 4 AI models to build the same fantasy game scene:
+
+One knight. One giant wolf. A frozen lake. 🐺⚔️
+
+🥇 Fable 5.2 — 28 min · $18
+🥈 GPT-6.2 Astra — 36 min · $24
+🥉 Kimi — 49 min · $32
+💀 Opus 5.5 — 63 min · $41
+
+The cheapest looks like a game I’d actually play.
+
+Which one are you booting up? 👀
 ```

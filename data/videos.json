@@ -4784,6 +4784,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127534194242793591"
  },
  {
+  "id": "2127695413863923845",
+  "title": "A game built in twenty-five minutes",
+  "title_zh": "二十五分钟内生成的一款游戏",
+  "category": "game",
+  "author": {
+   "handle": "RealFedeURU",
+   "name": "Fede(URU) 🇺🇾"
+  },
+  "postUrl": "https://x.com/RealFedeURU/status/2127695413863923845",
+  "createdAt": "2026-12-01T09:24:51.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127695413863923845/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127695413863923845/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127695413863923845"
+ },
+ {
   "id": "2127696724449952023",
   "title": "Python OpenGL video generation workflow demo",
   "title_zh": "Python 与 OpenGL 代码生成视频技巧演示",
@@ -5167,6 +5185,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128175815607394556"
  },
  {
+  "id": "2128196808031756799",
+  "title": "Recreating a glowing animated hello text effect",
+  "title_zh": "复刻发光的动态 hello 文字效果",
+  "category": "comparison",
+  "author": {
+   "handle": "21st_dev",
+   "name": "21st"
+  },
+  "postUrl": "https://x.com/21st_dev/status/2128196808031756799",
+  "createdAt": "2026-12-02T18:37:13.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128196808031756799/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/kimi-k3-1/2128196808031756799/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128196808031756799"
+ },
+ {
   "id": "2128221280671355134",
   "title": "Mechanical rotor comparison across four models",
   "title_zh": "四款AI机械转子仿真对比",
@@ -5183,5 +5219,242 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128221280671355134/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128221280671355134"
+ },
+ {
+  "id": "2128259137066659939",
+  "title": "Highway racing game comparison between two AI models",
+  "title_zh": "两款 AI 模型的高速赛车游戏对比",
+  "category": "comparison",
+  "author": {
+   "handle": "krypxbt",
+   "name": "kryp_"
+  },
+  "postUrl": "https://x.com/krypxbt/status/2128259137066659939",
+  "createdAt": "2026-12-02T22:44:54.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128259137066659939/video.mp4",
+  "promptShared": true,
+  "promptText": "gave gpt-6.2 astra and fable 5.2 the same prompt\n\n\"build a highway racing game\"\n\nsame prompt. both from scratch\n\nastra: 34 min, $6.71\nfable 5.2: 47 min, $12.40\n\nastra built a sunny coastal highway\npalm trees, wet asphalt, locked at ~160\n\nfable built a whole city at sunset\nskyscrapers, trucks, a x10 combo, 190+ on the speedo\nand a tunnel nobody asked for\n\nscore went 10k → 69k in 18 seconds\n\nastra was faster and cheaper\nfable built a world\n\nraw split in the video\n\nis a tunnel worth $5.69?",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128259137066659939/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128259137066659939"
+ },
+ {
+  "id": "2128288203824156818",
+  "title": "Building a multi-agent organization from scratch",
+  "title_zh": "从零构建多智能体团队架构",
+  "category": "explainer",
+  "author": {
+   "handle": "0xmollymoon",
+   "name": "mollymoon"
+  },
+  "postUrl": "https://x.com/0xmollymoon/status/2128288203824156818",
+  "createdAt": "2026-12-03T00:40:24.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128288203824156818/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128288203824156818/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128288203824156818"
+ },
+ {
+  "id": "2128290690601775274",
+  "title": "Hokusai's Great Wave animated as a 3D scene",
+  "title_zh": "北斋浮世绘巨浪的三维动态场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "superalesha",
+   "name": "Alexey Fateev"
+  },
+  "postUrl": "https://x.com/superalesha/status/2128290690601775274",
+  "createdAt": "2026-12-03T00:50:17.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128290690601775274/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128290690601775274/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128290690601775274"
+ },
+ {
+  "id": "2128291240563089759",
+  "title": "A lighthouse towing game in Three.js",
+  "title_zh": "Three.js 打造的灯塔拖曳游戏",
+  "category": "game",
+  "author": {
+   "handle": "kaji0x",
+   "name": "Kaji"
+  },
+  "postUrl": "https://x.com/kaji0x/status/2128291240563089759",
+  "createdAt": "2026-12-03T00:52:28.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128291240563089759/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128291240563089759/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128291240563089759"
+ },
+ {
+  "id": "2128440332631113861",
+  "title": "Spaceship scene comparison in orbit",
+  "title_zh": "轨道中的飞船场景对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Marlenuii",
+   "name": "Marlen"
+  },
+  "postUrl": "https://x.com/Marlenuii/status/2128440332631113861",
+  "createdAt": "2026-12-03T10:44:54.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128440332631113861/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128440332631113861/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128440332631113861"
+ },
+ {
+  "id": "2128454507181060483",
+  "title": "A kaleidoscope demo running in WebGL2",
+  "title_zh": "WebGL2 运行的万花筒生成演示",
+  "category": "particles",
+  "author": {
+   "handle": "Super_Nius",
+   "name": "Super Niu"
+  },
+  "postUrl": "https://x.com/Super_Nius/status/2128454507181060483",
+  "createdAt": "2026-12-03T11:41:13.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128454507181060483/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128454507181060483/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128454507181060483"
+ },
+ {
+  "id": "2128456234177032359",
+  "title": "Fully rigged alligator NPC in Unreal Engine",
+  "title_zh": "虚幻引擎中完全绑定的鳄鱼NPC",
+  "category": "game",
+  "author": {
+   "handle": "zer0point_eth",
+   "name": "Zero"
+  },
+  "postUrl": "https://x.com/zer0point_eth/status/2128456234177032359",
+  "createdAt": "2026-12-03T11:48:05.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128456234177032359/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128456234177032359/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128456234177032359"
+ },
+ {
+  "id": "2128467386709770687",
+  "title": "A project created from a short prompt",
+  "title_zh": "短提示词快速生成的项目展示",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "kaji0x",
+   "name": "Kaji"
+  },
+  "postUrl": "https://x.com/kaji0x/status/2128467386709770687",
+  "createdAt": "2026-12-03T12:32:24.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128467386709770687/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128467386709770687/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128467386709770687"
+ },
+ {
+  "id": "2128468930716950849",
+  "title": "Campfire scene comparison across three AI models",
+  "title_zh": "三大 AI 模型的营火场景生成对比",
+  "category": "comparison",
+  "author": {
+   "handle": "0X_Vetra",
+   "name": "VETRA"
+  },
+  "postUrl": "https://x.com/0X_Vetra/status/2128468930716950849",
+  "createdAt": "2026-12-03T12:38:32.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128468930716950849/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128468930716950849/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128468930716950849"
+ },
+ {
+  "id": "2128492068553019447",
+  "title": "A snowcat in a blizzard at night",
+  "title_zh": "暴风雪夜中的雪地车",
+  "category": "comparison",
+  "author": {
+   "handle": "0xLupenn",
+   "name": "Lupen"
+  },
+  "postUrl": "https://x.com/0xLupenn/status/2128492068553019447",
+  "createdAt": "2026-12-03T14:10:29.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128492068553019447/video.mp4",
+  "promptShared": true,
+  "promptText": "Caterpillar charges $800,000 for one real snowcat. A 19-year-old freelancer on Fiverr just built two for a client using nothing but AI - and the whole job cost him $0.83 in API calls\n\nClaude Opus 5.6 vs GPT-6.2 Astra. One prompt - snowcat in a blizzard at night. Astra came back in 20 minutes with a red PistenBully and a front plow cutting through snow. Opus took 37 and built a yellow industrial groomer with exhaust smoke and snow flying off the blade in real time\n\nParticle physics on every snowflake, volumetric lighting through the storm, drone camera orbiting the scene. No 3D artist, no render farm, no $10,000 Blender license. Two prompts and a lunch break\n\nA VFX studio would quote you $15,000 and three weeks for one of these. This kid sold both before dinner",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128492068553019447/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128492068553019447"
+ },
+ {
+  "id": "2128510534701998093",
+  "title": "Knight and giant wolf on a frozen lake",
+  "title_zh": "冰湖上的骑士与巨狼场景",
+  "category": "comparison",
+  "author": {
+   "handle": "Lummox_eth",
+   "name": "Lummox"
+  },
+  "postUrl": "https://x.com/Lummox_eth/status/2128510534701998093",
+  "createdAt": "2026-12-03T15:23:51.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128510534701998093/video.mp4",
+  "promptShared": true,
+  "promptText": "I asked 4 AI models to build the same fantasy game scene:\n\nOne knight. One giant wolf. A frozen lake. 🐺⚔️\n\n🥇 Fable 5.2 — 28 min · $18\n🥈 GPT-6.2 Astra — 36 min · $24\n🥉 Kimi — 49 min · $32\n💀 Opus 5.5 — 63 min · $41\n\nThe cheapest looks like a game I’d actually play.\n\nWhich one are you booting up? 👀",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128510534701998093/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128510534701998093"
+ },
+ {
+  "id": "2128525194151211261",
+  "title": "A 3D illuminated amusement park",
+  "title_zh": "3D灯光游乐园场景",
+  "category": "comparison",
+  "author": {
+   "handle": "laopai1990",
+   "name": "Patrick 老派"
+  },
+  "postUrl": "https://x.com/laopai1990/status/2128525194151211261",
+  "createdAt": "2026-12-03T16:22:07.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128525194151211261/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128525194151211261/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128525194151211261"
+ },
+ {
+  "id": "2128555162729881649",
+  "title": "3D anime girl model reconstruction comparison",
+  "title_zh": "3D动漫少女模型重建对比",
+  "category": "comparison",
+  "author": {
+   "handle": "masamunecode",
+   "name": "Masamune"
+  },
+  "postUrl": "https://x.com/masamunecode/status/2128555162729881649",
+  "createdAt": "2026-12-03T18:21:12.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128555162729881649/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128555162729881649/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128555162729881649"
  }
 ]
