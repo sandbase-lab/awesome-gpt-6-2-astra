@@ -2,16 +2,16 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 58 条 GPT-6.2 Astra 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 GPT-6.2 Astra 一键 **复刻**。第一次写 GPT-6.2 Astra 提示词？先看 [提示词写法](prompt-guide.md)。
+共 67 条 GPT-6.2 Astra 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 GPT-6.2 Astra 一键 **复刻**。第一次写 GPT-6.2 Astra 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，请打开 X 原帖查看完整讨论串。帖子原文保留作者语言。
 
-- [3D 场景](#3d-scene) (8)
+- [3D 场景](#3d-scene) (9)
 - [动效](#motion-graphics) (2)
-- [游戏](#game) (5)
+- [游戏](#game) (6)
 - [产品界面](#ui-demo) (1)
 - [讲解](#explainer) (3)
-- [测试对比](#comparison) (39)
+- [测试对比](#comparison) (46)
 
 <a id="3d-scene"></a>
 
@@ -116,6 +116,26 @@ GPT-6.2 Astra Ultra: Create a cinematic, photorealistic storm at sea at night, s
 
 ```text
 GPT-6.2-Astra: Create a cinematic, photorealistic tornado touching down on the Kansas plains in a self-contained HTML file. Generate the scene entirely through code, without downloaded images or 3D models. The camera sits on a dirt road at the edge of a wheat field, a safe distance away, as a supercell storm builds overhead and the funnel drops from the wall cloud and moves across the fields. Make the camera interactive: click and drag to look around a full 360 degrees, scroll to zoom in and out, and resume the automatic camera path after a few seconds of no input. Support touch too (drag to look, pinch to zoom). Choose the techniques yourself, then render, inspect, and iteratively improve the rotating funnel and its condensation, the debris cloud at the base, the dark wall cloud and storm structure, wheat fields bending in gusts, the eerie green and yellow storm light, rain curtains, and the camera shake until they feel convincing.
+```
+
+### 包含地铁站的浮动3D城市剖面沙盘
+
+[@8x8x8_x](https://x.com/8x8x8_x/status/2130195675107193187) · [观看](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2130195675107193187/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2130195675107193187?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+一句话提示词，直接搓出 70 秒电影级 3D 城市剖面沙盘——还能转着看？
+
+这是 @diegocabezas01 用 GPT-6.2-Astra Ultra 跑出来的浮动剖面块，细节拉得很满：
+
+· 街面层：酒店霓虹亮着，出租车和巴士照常在路上跑
+· 地底层：竖切直接露出地铁站，闸机、扶梯和停着开门的列车全在里面
+· 视觉表现：暗色背景下斜俯视角，地上地下同步发光，整片约 70 秒
+
+完整英文 Prompt 很短，直接抄作业：
+GPT-6.2-Astra Ultra: Build a cinematic, photorealistic 3D diorama of a city block cut open to show the subway station beneath it at night, shown as a floating cutaway block from a three-quarter overhead view on a dark background.
+
+原帖放评论区了👇
+#AI工具 #3D建模 #GPT
 ```
 
 <a id="motion-graphics"></a>
@@ -226,6 +246,35 @@ Set the scene in a war-torn city during heavy rain, featuring realistic weapons,
 Create an automatic cinematic gameplay sequence with movement, shooting, reloading, and taking cover. Include realistic animations, dynamic lighting, and interactive 360-degree camera controls.
 
 Aim for next-generation AAA game graphics, avoiding low-poly or cartoonish visuals. Choose the rendering techniques yourself, then render, inspect, and iteratively improve the simulation until it feels convincingly realistic. Push the visual quality and technical complexity as far as possible.
+```
+
+### Three.js制作的沙漠飞车竞速游戏
+
+[@0xpeepai](https://x.com/0xpeepai/status/2127930347245449468) · [观看](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2127930347245449468/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2127930347245449468?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+a desert pod racing game, running in the browser. total bill: $27.53...
+
+GPT-6.2 Astra built it in three.js, and the cost counter is on screen the whole time, climbing from $0.78
+
+here's the workflow:
+
+- step 1: astra: "a pod racing game in a red rock desert, two jet engines pulling a little cockpit on cables"
+- step 2: three.js: the canyon first: mesas, rock spires, a natural stone arch, a watchtower and flags
+- step 3: the racer: two big turbine engines linked by a crackling energy beam, the pilot's pod dragged behind
+- step 4: dust: every engine kicks up a trail of sand behind it
+- step 5: rival racers in red and white, so it's a race and not a demo
+- step 6: speed: motion blur, camera shake, the ground streaking past
+- step 7: camera modes: chase cam, low side shot, a slow orbit around the parked racer
+- step 8: shadows and late afternoon light, so every rock has a long shadow
+
+who does what:
+
+> astra: the track, the racers, the shaders
+> three.js: runs it in the browser
+> you: watch the counter and decide when it's good enough
+
+the energy beam between the engines is what people remember. everything else is a desert
 ```
 
 <a id="ui-demo"></a>
@@ -603,21 +652,6 @@ https://x.com/eliadele/status/2123878763624857693/video/1
 「結局どのAIに頼むのが正解？」
 → 同じ指示で見比べるのが一番早い
 Opus が Fable の約12倍の費用に見合うかは、動画で確かめてみてください。
-```
-
-### 水晶玻璃植物温室中的清晨漫步
-
-[@teddyaisi](https://x.com/teddyaisi/status/2124721602856354005) · [观看](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2124721602856354005/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2124721602856354005?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
-
-```text
-GPT-6.2-Astra vs Gemini 4 Neon.
-
-Pure three.js. Same prompt, 20-second morning walk through a Victorian crystal glass botanical conservatory.
-
-GPT-6.2-Astra (Top): $6.87 · 46m 46s
-Gemini 4 Neon (Bottom): $10.19 · 1h 13m 54s
-
-Astra or Neon?👇❤️
 ```
 
 ### 悬浮深海生态缸 3D 场景对比
@@ -1030,6 +1064,27 @@ raw split in the video
 is a tunnel worth $5.69?
 ```
 
+### Blender渲染的雨夜道顿堀场景对比
+
+[@mizugame_22](https://x.com/mizugame_22/status/2128466784365735960) · [观看](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128466784365735960/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128466784365735960?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 Neon に、同じ1行で「雨の夜の道頓堀」を Blender で作らせました。
+
+頼んだ1行はこれです。
+「雨の夜、ネオンが川面に映る大阪・道頓堀を、写真と見まがうほど写実的に。」
+
+上から Fable 5.2、Astra、Neon。どれも自分で Blender を動かして、描いては見て直すのをくり返しています（20回・30回・18回）。
+Fable は雨にかすむ看板の谷を川の真ん中から、Astra は鯛の立体看板の並ぶ岸を手すり越しに、Neon は提灯と縦看板の川筋を橋の手前から。同じ1行でも、見せ方がそれぞれ違いました。
+
+どれがいちばん好きですか。
+
+Same one-line prompt, three AIs: Claude Fable 5.2 (top), GPT-6.2 Astra, Gemini 4 Neon. Osaka's Dotonbori on a rainy night, built and rendered in Blender.
+
+外から取った素材は CC0（Poly Haven）だけ。曲は合成です。
+全部 Blender（@Blender）。Claude Fable 5.2・GPT-6.2 Astra・Gemini 4 Neon で作りました。
+```
+
 ### 暴风雪夜中的雪地车
 
 [@0xLupenn](https://x.com/0xLupenn/status/2128492068553019447) · [观看](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128492068553019447/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2128492068553019447?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
@@ -1061,4 +1116,147 @@ One knight. One giant wolf. A frozen lake. 🐺⚔️
 The cheapest looks like a game I’d actually play.
 
 Which one are you booting up? 👀
+```
+
+### 浏览器GTA风格游戏开发对比
+
+[@Solenxp](https://x.com/Solenxp/status/2129300289140220121) · [观看](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2129300289140220121/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2129300289140220121?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+chatgpt vs a chinese model most people haven't heard of. same task: a gta-style game in a browser tab. gpt-6.2 astra on top, step 5 on the bottom
+
+or make your own tonight. the claude code prompt is in the reply
+
+two different devs, two different prompts, same job. here's what each model shipped:
+
+> astra: a rainy harbor city at dusk, written in code. every car built procedurally down to the lights and the interior. wet roads, a cockpit view, dispatcher messages on the hud. the characters are the one part it didn't write: an image model drew them, tripo turned them into 3d, then astra rigged them
+> step 5, running inside claude code: a 1986 beach strip in the vice city style. drivable cars, people on the sidewalks, a minimap, palm shadows across the road, e to take a car, c for a drone view. the dev's own verdict: not perfect, but playable
+
+astra's city looks like a rainy console game and step 5's looks like a postcard from 1986. which one are you playing first?
+```
+
+### Three.js洞石浴池场景模型对比
+
+[@likka_ailive](https://x.com/likka_ailive/status/2129787970765128118) · [观看](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2129787970765128118/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2129787970765128118?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+今天换个风格，用暖奶白棚配色，用同一段纯代码 Three.js 提示词考了三家：酒店下沉洞石浴池 + 滴水涟漪 + 奶冻小黄鸭 🛁🐥
+
+先放主力对决（全是单文件离线直出，零外部模型和贴图）：
+▲ 上屏 GPT-6.2-Astra (xhigh)：23m 53s · 43 KB（Codex 订阅）
+▼ 下屏 Gemini 4 Neon (High)：10m 29s · 67 KB（agy Pro 订阅）
+
+一边精工雕细节，一边速度直接砍半。不剧透，单看观感和水波质感你投上面还是下面？👇
+
+（还顺手跑了 GPT-6.2-Sol xhigh，和完整提示词一起放评论区）
+```
+
+### 浏览器端大逃杀游戏生成对比
+
+[@nataliexbz](https://x.com/nataliexbz/status/2129963439384662375) · [观看](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2129963439384662375/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2129963439384662375?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+gpt-6.2 astra built f**king fortnite in a browser tab. in 24 minutes.
+
+claude fable 5.2 built one too. it took 164.
+
+and it's literally fortnite: you harvest wood, stone and metal with a pickaxe, throw up walls, floors and ramps, glide in from the sky, loot rare guns, and a storm squeezes 24 players into a shrinking circle until one is left
+
+the prompt: "a hyper-realistic, cinematic 3d third-person battle royale shooter that looks like a current big-budget console game running in the browser". one shot, no follow-ups
+
+fable: 1,022 lines, 2 files
+astra: 1,091 lines, 6 files
+
+nobody touches the controls. both games play themselves with bots
+
+fable's island is sunny: a pickaxe swinging at a tree, a rocket launcher, a wooden wall thrown up mid-fight, VICTORY on a snowy peak
+
+astra went dark: rain on a car with its headlights on, and a giant wall of blue lightning with a hero hanging on a cable beside it
+
+the scorecard: fable 33, astra 29. it works 8 vs 6, follows prompt 7 vs 6, looks 6 vs 5. astra only took extras, 7 vs 6
+
+so almost 7x the time bought fable 4 points. and on the channel's season table astra still leads, 5 wins to fable's 3
+
+play both:
+
+01 / fable's fortnite → opens in your browser, wasd + mouse: https://stobro.github.io/promptbattles-arena/2026-12-06-stormline/a.html
+
+02 / astra's fortnite → same controls, q to build, e to harvest: https://stobro.github.io/promptbattles-arena/2026-12-06-stormline/b.html
+
+03 / source code → every line each model wrote: https://github.com/stobro/promptbattles-arena/tree/main/2026-12-06-stormline
+
+04 / three.js → the free 3d engine both games run on: https://threejs.org
+
+which one would you drop into?
+```
+
+### Blender建造埃菲尔铁塔模型对比
+
+[@0xileri](https://x.com/0xileri/status/2130317460196725153) · [观看](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2130317460196725153/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2130317460196725153?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+I gave GPT-6.2 Astra and Claude Opus 5.5 the exact same prompt: build the Eiffel Tower's construction from 1887 to 1889 in Blender. With no reference image.
+
+- GPT-6.2 Astra: Took 1:51 Minutes and $0.23.
+- Claude Opus 5.5: Took 10:21 Minutes and $1.31.
+
+Astra was 5.6× faster and 5.6× cheaper. Opus wrote nearly 3× the code and put more detail into the tower.
+
+Which tower is better? 👇
+```
+
+### Astra与Opus雪花玻璃球生成效果对比
+
+[@low_perplexity](https://x.com/low_perplexity/status/2130320366807531602) · [观看](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2130320366807531602/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2130320366807531602?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+astra 6.2 cooked opus 5.6 💀
+
+prompt just two words: snow globe
+
+gpt-6.2 astra: 6 min. chimney smoke, fairy lights, gifts under the tree, a sled
+opus 5.6: 34 min. real glass and a church, but grey trees and a shake you barely see
+
+the hyped one took 5x longer and lost
+
+let it snow or let it go?
+```
+
+### 圣诞老人夜飞纽约动画多模型对比
+
+[@lateascent](https://x.com/lateascent/status/2130321639518716189) · [观看](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2130321639518716189/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2130321639518716189?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+f*ck, chatgpt flew santa over new york in 11 minutes. claude needed 26.
+
+same prompt, 2 fresh threads in t3 code: santa's sleigh over new york at night, 9 reindeer, a glowing red nose, a 15 second loop.
+
+claude opus 5.5, 26 min: the better city. the empire state against the moon, a gold sparkle trail, a dive down the avenue. but santa stays tiny in most shots.
+
+gpt-6.2-astra, 11 min: a big santa you can actually see, all 9 reindeer galloping, and the camera swings around to the front of the team.
+
+top or bottom?
+```
+
+### 四款AI模型挖掘机拆楼效果对比
+
+[@0xSatoshiv](https://x.com/0xSatoshiv/status/2130368623805931890) · [观看](https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2130368623805931890/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gpt-6-2-astra/2130368623805931890?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gpt-6-2-astra&utm_content=prompt-index)
+
+```text
+The $25 demolition looks like a movie. The $114 one looks like a LEGO set in a dust storm 😭
+
+Same prompt for all four: demolish a building with an excavator.
+
+GPT-6.2 Astra → $25 / 27 min
+GPT-6 Astra → $9 / 34 min
+Fable 5.2 → $87 / 77 min
+Opus 5.5 → $114 / 121 min
+
+GPT-6 Astra was the cheapest. I’d pay the extra $16 for 6.2, though. The chipped paint and battered bucket make it look like that excavator has actually seen a job site.
+
+Opus took two hours and still looks like it came out of a toy box 💀
+
+Which one are you hiring? 👀
+
+Chek Claude Motion Design Guide bellow ↓
 ```
